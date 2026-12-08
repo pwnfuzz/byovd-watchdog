@@ -2090,5 +2090,50 @@
       "removed": [],
       "status_changes": []
     }
+  },
+  {
+    "date": "08-12-2026",
+    "data": {
+      "added": [
+        {
+          "name": "usafe.sys",
+          "hash": "0ee3805b8a4ddc33d019c8be73b62214a15e74df031a462ee703bcdcb6eead79",
+          "driver_id": "1a768bca-478e-4552-8e7d-7e4863a984d3",
+          "source": "loldrivers"
+        },
+        {
+          "name": "filelock.sys",
+          "hash": "3f4c8f8ddcf2838071ff38099dac9af81935d88b7d62d94b1628b81626b8a353",
+          "driver_id": "1b169424-8871-43a6-bff1-d87209a6271f",
+          "source": "loldrivers"
+        },
+        {
+          "name": "acfilter64.sys",
+          "hash": "b8228fa1995bef013cf4686f1cb25c02a3d5b5e82110d86b47f46755472d1db7",
+          "driver_id": "24a64171-3bde-4c59-bf3d-4b2a1a42f180",
+          "source": "loldrivers"
+        },
+        {
+          "name": "shield.sys",
+          "hash": "88bedb050ce323e751c0a5136476a46b4112e7a875819980126190715a0edf40",
+          "driver_id": "3d90ea8a-2137-45c4-a97e-68e4cca48148",
+          "source": "loldrivers"
+        },
+        {
+          "name": "kvcore.sys",
+          "hash": "ae4abb650c7df1d3654afc814617de6f6589dc2c3be434154b3be0f6521e2259",
+          "driver_id": "a8739612-9387-4cda-8d44-d5ab9f406649",
+          "source": "loldrivers"
+        },
+        {
+          "name": "b84a695b-0469-4959-b82e-3671bfbb0a09",
+          "hash": null,
+          "driver_id": "b84a695b-0469-4959-b82e-3671bfbb0a09",
+          "source": "loldrivers"
+        }
+      ],
+      "removed": [],
+      "status_changes": []
+    }
   }
 ]
